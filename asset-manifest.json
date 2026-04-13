@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/movie_app_react/static/css/main.17eaab4a.css",
+    "main.js": "/movie_app_react/static/js/main.94225a19.js",
+    "index.html": "/movie_app_react/index.html",
+    "main.17eaab4a.css.map": "/movie_app_react/static/css/main.17eaab4a.css.map",
+    "main.94225a19.js.map": "/movie_app_react/static/js/main.94225a19.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.17eaab4a.css",
+    "static/js/main.94225a19.js"
+  ]
+}
